@@ -1,5 +1,6 @@
 # A. Схема БД
-## SQL
+## SQL:
+![sql_scheme](https://user-images.githubusercontent.com/42918083/139738266-2bb609f2-5b64-46ae-9e5d-3cacc34121b0.png)
 ## NoSQL
 # B. Описание назначений коллекций, типов данных и сущностей
 ## SQL: 
