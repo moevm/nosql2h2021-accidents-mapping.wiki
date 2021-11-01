@@ -15,4 +15,19 @@
 3. Generations (Поколения):
 * `id_model` - идентификатор модели, тип - `int`
 * `fullName` - полное название для конкретного поколения данной модели, тип - `string`
-* `id_model` - идентификатор модели, тип - `int`
+* `firstYearProduction` - первый год выпуска, тип - `int`
+* `lastYearProduction` - последний год выпуска, тип - `int`
+* `topSpeed` - максимальная скорость, тип - `float`
+* `acceleration` - разгон, тип - `float`
+* `lenght` - длина, тип - `float`
+* `width` - ширина, тип - `float`
+* `height` - высота, тип - `float`
+* `wheelbase` - расстояние между передними и задними колесами, тип - `float`
+* `wheelTrack` - расстояние между передними/задними колесами (именно по одной оси), тип - `float`
+* `groundClearance` - дорожный просвет, тип - `float`
+* `cargoVolume` - объем багажника, тип - `float`
+* `aerodynamics` - аэродинамика, тип - `float`
+* `driveType` - тип привода, тип - `string`
+* `gearbox` - коробка передач, тип - `string`
+* `fuel` - тип топлива, тип - `string`
+* `fuelCapacity` - вместимость топливных баков, тип - `float`
