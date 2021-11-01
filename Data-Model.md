@@ -1,1 +1,18 @@
-Welcome to the nosql2h2021-accidents-mapping wiki!
+# A. Схема БД
+## SQL
+## NoSQL
+# B. Описание назначений коллекций, типов данных и сущностей
+## SQL: 
+1. Cars (Машины):
+* `id_brand` - идентификатор марки, тип - `int`
+* `brand` - название марки, тип - `string`
+2. Models (Модели):
+* `id_brand` - идентификатор марки, тип - `int`
+* `id_model` - идентификатор модели, тип - `int`
+* `firstYearProduction` - первый год выпуска, тип - `int`
+* `engineType` - типы двигателей, тип - `string`
+* `style` - стиль модели (SEDANS, etc), тип - `string`
+3. Generations (Поколения):
+* `id_model` - идентификатор модели, тип - `int`
+* `fullName` - полное название для конкретного поколения данной модели, тип - `string`
+* `id_model` - идентификатор модели, тип - `int`
