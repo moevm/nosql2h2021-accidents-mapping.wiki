@@ -2,6 +2,7 @@
 ## SQL:
 ![sql_scheme](https://user-images.githubusercontent.com/42918083/139738266-2bb609f2-5b64-46ae-9e5d-3cacc34121b0.png)
 ## NoSQL
+![](https://drive.google.com/file/d/1q2hjx2bJ4uyClIUwvr0geUgghE9ayrQN/view?usp=sharing)
 # B. Описание назначений коллекций, типов данных и сущностей
 ## SQL: 
 1. Cars (Машины):
