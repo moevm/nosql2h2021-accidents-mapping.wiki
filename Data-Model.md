@@ -1,21 +1,22 @@
 # A. Схема БД
 ## SQL:
-![sql_scheme](https://user-images.githubusercontent.com/42918083/139738266-2bb609f2-5b64-46ae-9e5d-3cacc34121b0.png)
+![sql_](https://user-images.githubusercontent.com/42918083/139962161-11b12f44-6092-4b82-a12e-01e9ffd4d209.png)
 ## NoSQL
 ![](https://psv4.userapi.com/c536236/u187753500/docs/d44/48c60e031696/Untitled_Diagram_drawio.png?extra=K3kXMf18vbVL_Ezt6Xac9-8mKPR1uYJLtNMzsy4yYVavNHi7CNOoFpC6_gkI4jNHY22efOQjhOpVpreeL_lmv0dhsQnf1lz7yxjDRviIl8DkHU9L9FKiLX_6gV0-fqwhG-PRe7R4I57k37Yukw0swZ_B)
 
 # B. Описание назначений коллекций, типов данных и сущностей
 ## SQL: 
-1. Cars (Машины):
+1. Cars:
 * `id_brand` - идентификатор марки, тип - `int`
 * `brand` - название марки, тип - `string`
-2. Models (Модели):
+2. Models:
 * `id_brand` - идентификатор марки, тип - `int`
 * `id_model` - идентификатор модели, тип - `int`
+* `modelName` - название модели, тип - `string`
 * `firstYearProduction` - первый год выпуска, тип - `int`
 * `engineType` - типы двигателей, тип - `string`
 * `style` - стиль модели (SEDANS, etc), тип - `string`
-3. Generations (Поколения):
+3. Generations:
 * `id_model` - идентификатор модели, тип - `int`
 * `fullName` - полное название для конкретного поколения данной модели, тип - `string`
 * `firstYearProduction` - первый год выпуска, тип - `int`
@@ -34,6 +35,17 @@
 * `gearbox` - коробка передач, тип - `string`
 * `fuel` - тип топлива, тип - `string`
 * `fuelCapacity` - вместимость топливных баков, тип - `float`
+4. RTA:
+* `year` - идентификатор аварий (год, когда они случились), тип - `int`
+* `carBrand` - марка машины, тип - `string`
+* `carModel` - модель машины, тип - `string`
+* `size` - размер, тип - `string`
+* `modelType` - тип (стиль машины), тип - `string`
+* `overallDeathRate` - общая смертность, тип - `int`
+* `multivehicleCrashDeathRate` - ДТП с несколькими машинами, тип - `int`
+* `singlevehicleCrashDeathRate` - ДТП с одной машиной, тип - `int`
+
+
 ## NoSQL: 
 1. Сущности:
 * `Cars` (марки машин) - множество всех марок машин, представленных в каталоге.
