@@ -2,7 +2,7 @@
 ## SQL:
 ![sql_scheme](https://user-images.githubusercontent.com/42918083/139738266-2bb609f2-5b64-46ae-9e5d-3cacc34121b0.png)
 ## NoSQL
-https://psv4.userapi.com/c520036/u187753500/docs/d8/d9f448d7dcda/Untitled_Diagram_drawio.png?extra=FZIpS4ia175LF5mMhlwlxe1aLKGUXESCUM1o7jgPewlxj5I7PDq48yW4s7U-c26DtQXiDjkcbtzMFJS2YiNOnsw7waqFMGt1hxP8mCy8mwxLeZXgDgta-P1HueVj4bluHdrMQ7AcWXAlYOHz0bmF056Z
+![](https://psv4.userapi.com/c520036/u187753500/docs/d8/d9f448d7dcda/Untitled_Diagram_drawio.png?extra=FZIpS4ia175LF5mMhlwlxe1aLKGUXESCUM1o7jgPewlxj5I7PDq48yW4s7U-c26DtQXiDjkcbtzMFJS2YiNOnsw7waqFMGt1hxP8mCy8mwxLeZXgDgta-P1HueVj4bluHdrMQ7AcWXAlYOHz0bmF056Z)
 
 # B. Описание назначений коллекций, типов данных и сущностей
 ## SQL: 
