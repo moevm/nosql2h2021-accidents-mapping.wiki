@@ -37,8 +37,8 @@
 ## NoSQL: 
 База данных каталога машин представляет собой коллекцию документов,  содержащих информацию о марках машин, а именно: "_id", "brand", "models". Множество моделей, относящихся к одной марке, представляется вложенными документами, хранящимися в поле "models" и имеющими следующий перечень полей: "_id", "modelName" (название модели), "firstYearProduction", "engineType", "style", "generations". Последнее поле представляет из себя вложенную коллекцию поколений машин конкретной модели с полями, перечисленными в разделе 3 описания реляционной СУБД.
 
-D. Примеры хранения данных в БД.
-##База данных Каталог машин (Car_catalog):
-![](https://psv4.userapi.com/c534536/u187753500/docs/d28/d61cb479e8a7/Snimok_ekrana_2021-11-02_v_17_38_21.png?extra=x0odgn9yk2GgPN0L0Yq0Q7KYme7UIUyd90J52SbK6r7lvQgEbm81yjXbfBN6VDIiUKVfLKyudssHnEDgS8ZpgFEnvZEM5coGARl7TL3u5CUlyTDHRkZJYdEccStQrGy8hNFzR7kWl5oHl77VKrrGnb0E)
-##База данных ДТП (RTA):
-![](https://psv4.userapi.com/c536132/u187753500/docs/d5/3c153507a76a/Snimok_ekrana_2021-11-02_v_19_56_09.png?extra=8VlVJStosiIgddcqU3pzr-tDAQvpJtKEwfNhn9wxWAzsijff37Ud-qDBWaRCNUwG8BFSA7CM4KhSmqTJkVitt_bJ4Rr85TU-e9YGCOCbPibZKDy4lQ63CIlEnzGdGhuJRfyhwq3uObH3RTKpw0jX4kCR)
+# D. Примеры хранения данных в БД.
+## База данных Каталог машин (Car_catalog):
+![](https://psv4.userapi.com/c532036/u187753500/docs/d48/5298fa49fad2/example_carcat.jpg?extra=Z9uAPyHwyaZ0G1qa5Z6JBVny1SqqzeuHX3vMASD-FvyUqfXKkHSs0Xo5LiAc02HnbsfyNp-8F_pZOWKJpTAvJnAP1M7MveXwFBgJf3zWuhCk8Ymt3JTmRCNX5zcYRefiipnr_GN7z0zoMLphSCRzsiPV)
+## База данных ДТП (RTA):
+![](https://psv4.userapi.com/c532036/u187753500/docs/d15/0d600908fb85/exapmle_RTA.jpg?extra=J54dHDHoDy8jKVrqMd9M0knMDg9MOAze4U4d_tMRD5Ly0q6u5b_9-3at3TEVtnf5yGGtCkTQBBUb8uBALG2q-IeJEFk_Ni5pxYmpoHwXz3_iDKNbcSuLUzvJ3K50NIbQNwca7GZxLD-y31g71kj7Ohl8)
