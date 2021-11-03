@@ -46,48 +46,48 @@
 * `singlevehicleCrashDeathRate` - ДТП с одной машиной, тип - `int`
 
 ## NoSQL: 
-1. Сущности и типы данных:
+1. Сущности, типы данных и их размер:
 * `Cars` (марки машин) - множество всех марок машин, представленных в каталоге. Со следующими атрибутами:
-- `_id`
-- `brand`
-- `models`
+> - `_id`
+> - `brand`
+> - `models`
 
 * `Models` (модели машин) - множества  моделей машин, относящихся к конкретным маркам. То есть 1 марке соответствует n моделей. Со следующими атрибутами:
-- `modelName`
-- `firstYearProduction`
-- `engineType`
-- `style`
-- `generations`
+> - `modelName`
+> - `firstYearProduction`
+> - `engineType`
+> - `style`
+> - `generations`
 
 * `Generations` (поколения моделей машин) - множества поколений моделей машин, относящиеся к конкретным маркам. То есть 1 модели соответствует n марок. Со следующими атрибутами:
-- `fullName` 
-- `firstYearProduction`
-- `lastYearProduction`
-- `topSpeed` 
-- `acceleration` 
-- `lenght` 
-- `width` 
-- `height` 
-- `wheelbase` 
-- `wheelTrack` 
-- `groundClearance`
-- `cargoVolume`
-- `aerodynamics` 
-- `driveType`
-- `gearbox` 
-- `fuel` 
-- `fuelCapacity`
+> - `fullName` 
+> - `firstYearProduction`
+> - `lastYearProduction`
+> - `topSpeed` 
+> - `acceleration` 
+> - `lenght` 
+> - `width` 
+> - `height` 
+> - `wheelbase` 
+> - `wheelTrack` 
+> - `groundClearance`
+> - `cargoVolume`
+> - `aerodynamics` 
+> - `driveType`
+> - `gearbox` 
+> - `fuel` 
+> - `fuelCapacity`
 
 * `RTA` (ДТП) - список ДТП, произошедших за некоторый временной промежуток.
-- `_id`
-- `year`
-- `brand`
-- `model`
-- `size`
-- `modelType`
-- `overallDeathRate`
-- `multivehicleCrashDeathRate`
-- `singlevehicleCrashDeathRate`
+> - `_id`
+> - `year`
+> - `brand`
+> - `model`
+> - `size`
+> - `modelType`
+> - `overallDeathRate`
+> - `multivehicleCrashDeathRate`
+> - `singlevehicleCrashDeathRate`
 
 2. Коллекции:
 * Коллекция `Car_catalog`: множество документов, содержащих информацию о марках машин, а именно: `_id`, `brand`, `models`. Множество моделей, относящихся к одной марке, представляется вложенными документами, хранящимися в поле `models` и имеющими следующий перечень полей: `modelName` (название модели), `firstYearProduction`, `engineType`, `style`, `generations`. Последнее поле представляет из себя вложенную коллекцию поколений машин конкретной модели с полями, перечисленными в разделе 3 описания реляционной СУБД.
