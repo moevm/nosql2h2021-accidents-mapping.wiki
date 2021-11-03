@@ -46,48 +46,11 @@
 * `singlevehicleCrashDeathRate` - ДТП с одной машиной, тип - `int`
 
 ## NoSQL: 
-1. Сущности, типы данных и их размер:
-* `Cars` (марки машин) - множество всех марок машин, представленных в каталоге. Со следующими атрибутами:
-> - `_id`
-> - `brand`
-> - `models`
-
-* `Models` (модели машин) - множества  моделей машин, относящихся к конкретным маркам. То есть 1 марке соответствует n моделей. Со следующими атрибутами:
-> - `modelName`
-> - `firstYearProduction`
-> - `engineType`
-> - `style`
-> - `generations`
-
-* `Generations` (поколения моделей машин) - множества поколений моделей машин, относящиеся к конкретным маркам. То есть 1 модели соответствует n марок. Со следующими атрибутами:
-> - `fullName` 
-> - `firstYearProduction`
-> - `lastYearProduction`
-> - `topSpeed` 
-> - `acceleration` 
-> - `lenght` 
-> - `width` 
-> - `height` 
-> - `wheelbase` 
-> - `wheelTrack` 
-> - `groundClearance`
-> - `cargoVolume`
-> - `aerodynamics` 
-> - `driveType`
-> - `gearbox` 
-> - `fuel` 
-> - `fuelCapacity`
-
+1. Сущности, типы данных и размеры:
+* `Cars` (марки машин) - множество всех марок машин, представленных в каталоге. 
+* `Models` (модели машин) - множества  моделей машин, относящихся к конкретным маркам. То есть 1 марке соответствует n моделей.
+* `Generations` (поколения моделей машин) - множества поколений моделей машин, относящиеся к конкретным маркам. То есть 1 модели соответствует n марок.
 * `RTA` (ДТП) - список ДТП, произошедших за некоторый временной промежуток.
-> - `_id`
-> - `year`
-> - `brand`
-> - `model`
-> - `size`
-> - `modelType`
-> - `overallDeathRate`
-> - `multivehicleCrashDeathRate`
-> - `singlevehicleCrashDeathRate`
 
 2. Коллекции:
 * Коллекция `Car_catalog`: множество документов, содержащих информацию о марках машин, а именно: `_id`, `brand`, `models`. Множество моделей, относящихся к одной марке, представляется вложенными документами, хранящимися в поле `models` и имеющими следующий перечень полей: `modelName` (название модели), `firstYearProduction`, `engineType`, `style`, `generations`. Последнее поле представляет из себя вложенную коллекцию поколений машин конкретной модели с полями, перечисленными в разделе 3 описания реляционной СУБД.
@@ -124,6 +87,49 @@ B - bytes \
 `year`,`overallDeathRate`, `multivehicleCrashDeathRate`,`singlevehicleCrashDeathRate` &#8594; **4B** \
 Ключ: `carModel` &#8594; **varchar37B** \
 Объем будет увеличиваться линейно по мере увеличения количества объектов
+
+## NoSQL: 
+* Сущность `Cars` (марки машин):
+> - `_id`: ObjectID (12 Byte)
+> - `brand`: String
+> - `models`: Array[Object]
+
+* Сущность `Models` (модели машин):
+> - `modelName`: String
+> - `firstYearProduction`: Integer (4 Byte)
+> - `engineType`: String
+> - `style`: String
+> - `generations`: Array[Object]
+
+* Сущность `Generations` (поколения моделей машин):
+> - `fullName`: String
+> - `firstYearProduction`: Integer (4 Byte)
+> - `lastYearProduction`: Integer (4 Byte)
+> - `topSpeed`: Double
+> - `acceleration`: Double
+> - `lenght`: Double
+> - `width`: Double
+> - `height`: Double
+> - `wheelbase`: Double
+> - `wheelTrack`: Double
+> - `groundClearance`: Double
+> - `cargoVolume`: Double
+> - `aerodynamics`: Double
+> - `driveType`: String
+> - `gearbox`: String
+> - `fuel`: String
+> - `fuelCapacity`: Double
+
+* Сущность `RTA` (ДТП):
+> - `_id`: ObjectID (12 Byte)
+> - `year`: Integer (4 Byte)
+> - `brand`: String
+> - `model`: String
+> - `size`: String
+> - `modelType`: String
+> - `overallDeathRate`: Integer (4 Byte)
+> - `multivehicleCrashDeathRate`: Integer (4 Byte)
+> - `singlevehicleCrashDeathRate`: Integer (4 Byte)
 
 # B.D. Избыточность модели (отношение между фактическим объемом модели и “чистым” объемом данных)
 ## SQL:
