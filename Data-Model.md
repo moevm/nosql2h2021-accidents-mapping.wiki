@@ -89,48 +89,48 @@ B - bytes \
 Объем будет увеличиваться линейно по мере увеличения количества объектов
 
 ## NoSQL: 
-
+Типы данных и необходимое количество памяти, для хранения (в Byte):
 Сущность `Cars` (марки машин):
-- `_id`: тип - ObjectID, размер - 12 Byte
-- `brand`: тип - String, размер - в кодировке UTF-8, используемой в Mongo DB, 1 символ латинского алфавита занимает 1 байт, следовательно, при среднем размере названия бренда, примерный размер ~ 17 Byte
-- `models`: тип - Array[Object], размер - пусть среднее число моделей для каждой марки `m`,  тогда размер = `m`*size(Object), где Object - Сущность `Models`. 
+- `_id` тип - ObjectID, размер - 12 Byte
+- `brand` тип - String, размер - в кодировке UTF-8, используемой в Mongo DB, 1 символ латинского алфавита занимает 1 байт, следовательно, при среднем размере названия бренда, примерный размер ~ 17 Byte
+- `models` тип - Array[Object], размер - пусть среднее число моделей для каждой марки `m`,  тогда размер = `m`*size(Object), где Object - Сущность `Models`. 
 
-* Сущность `Models` (модели машин):
-- `modelName`: тип - String, размер ~ 35 Byte
-- `firstYearProduction`: тип - Integer, размер - 4 Byte
-- `engineType`: тип - String, размер ~ 20 Byte
-- `style`: тип - String, размер ~ 20 Byte
-- `generations`: тип - Array[Object], размер - пусть среднее число поколений для каждой модели машины `l`, тогда размер = `l`*size(Object), где Object - Сущность `Generations`. 
+Сущность `Models` (модели машин):
+- `modelName` тип - String, размер ~ 35 Byte
+- `firstYearProduction` тип - Integer, размер - 4 Byte
+- `engineType` тип - String, размер ~ 20 Byte
+- `style` тип - String, размер ~ 20 Byte
+- `generations` тип - Array[Object], размер - пусть среднее число поколений для каждой модели машины `l`, тогда размер = `l`*size(Object), где Object - Сущность `Generations`. 
 
-* Сущность `Generations` (поколения моделей машин):
-- `fullName`: тип - String, размер ~ 40 Byte 
-- `firstYearProduction`: тип - Integer, размер - 4 Byte
-- `lastYearProduction`: тип - Integer, размер - 4 Byte
-- `topSpeed`: тип - Double, размер - 8 Byte
-- `acceleration`: тип - Double, размер - 8 Byte
-- `lenght`: тип - Double, размер - 8 Byte
-- `width`: тип - Double, размер - 8 Byte
-- `height`: тип - Double, размер - 8 Byte
-- `wheelbase`: тип - Double, размер - 8 Byte
-- `wheelTrack`: тип - Double, размер - 8 Byte
+Сущность `Generations` (поколения моделей машин):
+- `fullName` тип - String, размер ~ 40 Byte 
+- `firstYearProduction` тип - Integer, размер - 4 Byte
+- `lastYearProduction` тип - Integer, размер - 4 Byte
+- `topSpeed` тип - Double, размер - 8 Byte
+- `acceleration` тип - Double, размер - 8 Byte
+- `lenght` тип - Double, размер - 8 Byte
+- `width` тип - Double, размер - 8 Byte
+- `height` тип - Double, размер - 8 Byte
+- `wheelbase` тип - Double, размер - 8 Byte
+- `wheelTrack` тип - Double, размер - 8 Byte
 - `groundClearance`: тип - Double, размер - 8 Byte
-- `cargoVolume`: тип - Double, размер - 8 Byte
-- `aerodynamics`: тип - Double, размер - 8 Byte
-- `driveType`: тип - String, размер ~ 20 Byte
-- `gearbox`: тип - String, размер ~ 20 Byte
-- `fuel`: тип - String, размер ~ 20 Byte
-- `fuelCapacity`: тип - Double, размер - 8 Byte
+- `cargoVolume` тип - Double, размер - 8 Byte
+- `aerodynamics` тип - Double, размер - 8 Byte
+- `driveType` тип - String, размер ~ 20 Byte
+- `gearbox` тип - String, размер ~ 20 Byte
+- `fuel` тип - String, размер ~ 20 Byte
+- `fuelCapacity` тип - Double, размер - 8 Byte
 
-* Сущность `RTA` (ДТП):
-- `_id`: тип - ObjectID, размер - 12 Byte
-- `year`: тип - Integer, размер - 4 Byte
-- `brand`: тип - String, размер ~ 17 Byte
-- `model`: тип - String, размер ~ 37 Byte
-- `size`: тип - String, размер ~ 20 Byte
-- `modelType`: тип - String, размер ~ 20 Byte
-- `overallDeathRate`: тип - Integer, размер - 4 Byte
-- `multivehicleCrashDeathRate`: тип - Integer, размер - 4 Byte
-- `singlevehicleCrashDeathRate`: тип - Integer, размер - 4 Byte
+Сущность `RTA` (ДТП):
+- `_id` тип - ObjectID, размер - 12 Byte
+- `year` тип - Integer, размер - 4 Byte
+- `brand` тип - String, размер ~ 17 Byte
+- `model` тип - String, размер ~ 37 Byte
+- `size` тип - String, размер ~ 20 Byte
+- `modelType` тип - String, размер ~ 20 Byte
+- `overallDeathRate` тип - Integer, размер - 4 Byte
+- `multivehicleCrashDeathRate` тип - Integer, размер - 4 Byte
+- `singlevehicleCrashDeathRate` тип - Integer, размер - 4 Byte
 
 # B.D. Избыточность модели (отношение между фактическим объемом модели и “чистым” объемом данных)
 ## SQL:
