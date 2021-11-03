@@ -188,6 +188,25 @@ ON Cars.id_brand = Models.id_brand
 WHERE modelName == 'AUDI S8';
 ```
 3. Обновление информации о поколении определенной модели
+```
+UPDATE Generations
+
+SET fullName == (SELECT customers.customer_name
+                          FROM customers
+                         WHERE customers.customer_id = suppliers.supplier_id),
+
+    column2 = expression2,
+
+
+    column_n = expression_n
+WHERE conditions];
+db.cars.updateOne(
+      { "brand": "AUDI", "models": {"modelName": "AUDI S8"}, "generations": 
+{"fullName": "AUDI S8", "firstYearProduction": "1999", "lastYearProduction": "2003"}},
+      { $set: {"models" : "generations": {"topSpeed": "200", "wheelBase": "2834"} },
+      { upsert: true }
+   );
+```
 ## NoSQL:
 1. Добавление новой записи
 ```
@@ -221,7 +240,9 @@ db.cars.insertOne(
 })
 ```
 2. Поиск по названию модели \
-```db.cars.find({brand:"AUDI", models:{modelName: 'AUDI S8'}})```
+```
+db.cars.find({brand:"AUDI", models:{modelName: 'AUDI S8'}})
+```
 3. Обновление информации о поколении определенной модели
 ```
 db.cars.updateOne(
