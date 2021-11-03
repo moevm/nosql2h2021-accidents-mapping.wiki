@@ -175,7 +175,8 @@ V_dirty/V_clean = 2129m/1417m &asymp; 1.5.
 ```
 
 ```
-
+# C. Сравнение моделей.
+Удельный объем информации в SQL - 1769.76m, в Mongo DB - 2129m. Следовательно, с точки зрения потребления ресурсов, SQL является более предпочтительным инструментом.
 # D. Примеры хранения данных в БД.
 ## База данных Каталог машин (Car_catalog):
 ![](https://psv4.userapi.com/c532036/u187753500/docs/d17/7585c1b3ffc5/Snimok_ekrana_2021-11-02_v_22_58_00.png?extra=nyabXW4I0br4O9_oWMmqoehHuIolDMC-ZZIz1XMXyb_QWMp3qJDeABmx9RCsiuX45LCUq1SupCSAMEBDLq8kRJRa8j45x2Uh0nrZLmy-_zxQMqu92HbaDq9OyzmfjXqyxjIQgmGZzS3bjwaGaWfGx5lr)
