@@ -145,8 +145,10 @@ V_dirty / V_clean &asymp; 1.27
 ## NoSQL: 
 Вычисление чистого объема данных: \
 Пусть n - число марок, m - число моделей, l - число поколений, z - количество записей о дорожно-транспортных происшествиях.\
-Тогда V_clear = n * size(Cars) + m * size(Models) + l * size(Generations) + z * size(RTA) = n * `brand` + m * (`modelName` + `firstYearProduction` + `engineType` + `style`) + l * (`fullName` + ... + `fuelCapacity`) + z * (`year` + ... + `singlevehicleCrashDeathRate`) = n * 17 + m * (35 + 4 + 20 * 2) + l * (40 + 4 * 2 + 8 * 10 + 20 * 3 + 8) + z * (17 + 37 + 20 * 2 + 4 * 4) = 17n + 79m + 196l + 110z.
-Поля: _id не учитываются.
+Тогда V_clean = n * size(Cars) + m * size(Models) + l * size(Generations) + z * size(RTA) = n * `brand` + m * (`modelName` + `firstYearProduction` + `engineType` + `style`) + l * (`fullName` + ... + `fuelCapacity`) + z * (`year` + ... + `singlevehicleCrashDeathRate`) = n * 17 + m * (35 + 4 + 20 * 2) + l * (40 + 4 * 2 + 8 * 10 + 20 * 3 + 8) + z * (17 + 37 + 20 * 2 + 4 * 4) = 17n + 79m + 196l + 110z.
+Поля: _id не учитываются.\
+Фактический объем модели:\
+V_dirty = V_clean + V_keys = (17n + 79m + 196l + 110z) + (n * 12 + z +* 12) = 17n + 79m + 196l + 110z + 12n + 12z = 29n + 79m + 196l + 122z.
 
 # B.E. Направление роста модели при увеличении количества объектов каждой сущности
 ## SQL: 
