@@ -181,11 +181,11 @@ INSERT INTO Generations (id_model, fullName, firstYearProduction, lastYearProduc
 ```
 2. Поиск по названию модели
 ```
-SELECT Cars.brand, Models.modelName, Models.firstYearProduction, Models.engineType, Models.style FROM Cars, Models
+SELECT Cars.brand, Models.modelName, Models.firstYearProduction, Models.engineType, Models.style 
+FROM Cars
 LEFT JOIN Models
 ON Cars.id_brand = Models.id_brand
-WHERE Cars.brand == 'AUDI'
-AND modelName == 'AUDI S8'
+WHERE modelName == 'AUDI S8';
 ```
 3. Обновление информации о поколении определенной модели
 ## NoSQL:
@@ -220,7 +220,7 @@ db.cars.insertOne(
   }
 })
 ```
-2. Поиск по названию модели
+2. Поиск по названию модели \
 ```db.cars.find({brand:"AUDI", models:{modelName: 'AUDI S8'}})```
 3. Обновление информации о поколении определенной модели
 ```
