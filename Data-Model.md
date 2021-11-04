@@ -268,6 +268,6 @@ NoSQL: O(n + m), где n - размер коллекции cars, m - макси
    
 # D. Примеры хранения данных в БД.
 ## База данных Каталог машин (Car_catalog):
-![](https://psv4.userapi.com/c532036/u187753500/docs/d17/7585c1b3ffc5/Snimok_ekrana_2021-11-02_v_22_58_00.png?extra=nyabXW4I0br4O9_oWMmqoehHuIolDMC-ZZIz1XMXyb_QWMp3qJDeABmx9RCsiuX45LCUq1SupCSAMEBDLq8kRJRa8j45x2Uh0nrZLmy-_zxQMqu92HbaDq9OyzmfjXqyxjIQgmGZzS3bjwaGaWfGx5lr)
+![](/Users/anastasiia_maxim/Desktop/Снимок экрана 2021-11-04 в 11.44.52.png)
 ## База данных ДТП (RTA):
 ![](https://psv4.userapi.com/c532036/u187753500/docs/d15/0d600908fb85/exapmle_RTA.jpg?extra=J54dHDHoDy8jKVrqMd9M0knMDg9MOAze4U4d_tMRD5Ly0q6u5b_9-3at3TEVtnf5yGGtCkTQBBUb8uBALG2q-IeJEFk_Ni5pxYmpoHwXz3_iDKNbcSuLUzvJ3K50NIbQNwca7GZxLD-y31g71kj7Ohl8)
