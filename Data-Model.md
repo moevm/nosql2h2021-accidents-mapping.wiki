@@ -209,7 +209,6 @@ WHERE id_model == (SELECT Models.id_model
 ```
 db.cars.insertOne(
 {
-  _id: ObjectId("84932742398472657403"),
   brand: "AUDI"
 	models: {
       "modelName": "AUDI S8",
