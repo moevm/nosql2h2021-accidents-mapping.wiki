@@ -4,6 +4,8 @@
 ## NoSQL:
 ![](https://psv4.userapi.com/c532036/u187753500/docs/d48/8db0f8ff9699/Untitled_Diagram_drawio.png?extra=2rvcfZB_a10B7E5qrWU61maciSQTyM-ABEyZoHz0Vj97KetO7OKJZ-gXnMKHss4aeof0VOk82lIVs0PoZ6W_gINf-Pk8jguwNqomkoJworMnHQZaP2pwhKUXHnCSZGAuxu83SAbSHQuWzsbk5lBNZd1oVA)
 
+![nosql_](https://user-images.githubusercontent.com/42918083/142773325-0c28fae1-a3db-4e2b-b41d-f53afc042eff.png)
+
 # B. Описание назначений коллекций, типов данных и сущностей
 ## SQL: 
 1. Cars:
@@ -280,6 +282,6 @@ db.cars.updateOne(
    
 # D. Примеры хранения данных в БД.
 ## Коллекция Каталог машин (Car_catalog):
-![](https://drive.google.com/file/d/1dq1nbU9e9QQZ7Pxmp_M5tL-KHQB4B-2s/view?usp=sharing)
+<img width="502" alt="Snimok_ekrana_2021-11-04_v_11_44_52" src="https://user-images.githubusercontent.com/42918083/142773327-f5023681-2100-4f78-9a67-73169620274a.png">
 ## Коллекция ДТП (RTA):
-![](https://psv4.userapi.com/c532036/u187753500/docs/d2/f10d07666d43/Snimok_ekrana_2021-11-04_v_11_50_24.png?extra=yvtTyqqMCpW3ZjiyExBmKXb_GxonWlJjB70xn3IhtvwoZratrkvOz_tKXYnoZij7WvXD8vjZVTLKpQ8TF_J9t2Baj_CY16FLOoU88ZRHHV3qpOGaCBOEMI3pLhPXH3C64cAZVGTm8S68tEEkSs3BAuyB)
+<img width="297" alt="Snimok_ekrana_2021-11-04_v_11_50_24" src="https://user-images.githubusercontent.com/42918083/142773329-ec679873-7b53-4338-90c0-3ddabc481257.png">
