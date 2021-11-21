@@ -283,5 +283,6 @@ db.cars.updateOne(
 # D. Примеры хранения данных в БД.
 ## Коллекция Каталог машин (Car_catalog):
 <img width="502" alt="Snimok_ekrana_2021-11-04_v_11_44_52" src="https://user-images.githubusercontent.com/42918083/142773327-f5023681-2100-4f78-9a67-73169620274a.png">
+
 ## Коллекция ДТП (RTA):
 <img width="297" alt="Snimok_ekrana_2021-11-04_v_11_50_24" src="https://user-images.githubusercontent.com/42918083/142773329-ec679873-7b53-4338-90c0-3ddabc481257.png">
